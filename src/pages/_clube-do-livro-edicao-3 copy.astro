@@ -1,0 +1,839 @@
+---
+import Layout from "../layouts/Layout.astro";
+import { Image } from "astro:assets";
+
+import obraA from "../assets/images/clube-do-livro/livro-um-amor-sara-mesa.webp";
+import obraB from "../assets/images/clube-do-livro/livro-a-contagem-dos-sonhos-chimanda-ngozi-adichie.webp";
+import obraC from "../assets/images/clube-do-livro/livro-parque-das-irmas-magnificas-camila-sosa.webp";
+import obraD from "../assets/images/clube-do-livro/livro-o-ano-do-pensamento-magico-joan-didion.webp";
+
+import capaDororidade from "../assets/images/clube-do-livro/livro-tudo-sobre-o-amor-bell-hooks.webp";
+
+import mediadoraFlavia from "../assets/images/clube-do-livro/flavia.jpg";
+import mediadoraRenata from "../assets/images/clube-do-livro/renata.webp";
+
+const obras = [
+  {
+    src: obraA,
+    srcHover: obraA,
+    alt: "Um Amor - da espanhola Sara Mesa",
+    caption: "Um Amor",
+    author: "Sara Mesa (Espanha)",
+    month: "",
+  },
+  {
+    src: obraC,
+    srcHover: obraC,
+
+    alt: "A contagem dos sonhos — da nigeriana Chimamanda Ngozi Adichie",
+    caption: "A contagem dos sonhos",
+    author: "Chimamanda Ngozi Adichie (Nigéria)",
+    month: "",
+  },
+  {
+    src: obraB,
+    srcHover: obraB,
+    alt: "O parque das irmãs magníficas — da argentina Camila Sosa Villada",
+    caption: "O parque das irmãs magníficas",
+    author: "Camila Sosa Villada (Argentina)",
+    month: "",
+  },
+  {
+    src: obraD,
+    srcHover: obraD,
+
+    alt: "O ano do pensamento mágico — da estadunidense Joan Didion",
+    caption: "O ano do pensamento mágico",
+    author: "Joan Didion (Estados Unidos)",
+    month: "",
+  },
+];
+
+const testimonials = [
+  {
+    quote:
+      "AParticipei, esse ano, da 2ª edição do clube do livro ELAborando Mulheridades. E, apesar de não poder estar em todos os encontros, sempre tive a certeza de que não estava lendo sozinha.",
+    body: "A escuta da Flávia e da Renata fez toda a diferença: todas nós pudemos dividir angústias e também admiração sobre a socialização feminina a partir da lente das personagens e da escrita das autoras. A curadoria das obras é fantástica, tive acesso a livros incríveis e os encontros são imperdíveis: pudemos aprofundar no nosso próprio entendimento das histórias e, ainda, adicionar perspectivas únicas que expandiram ainda mais a compreensão das obras. ",
+    name: "Paula Miller Starling",
+  },
+  {
+    quote:
+      "O Clube é um exercício coletivo, feminino, profundo e corajoso de olharmos para o mundo e para nós mesmas sem medo e com rede de apoio.",
+    body: "A curadoria dos livros é extremamente bem executada e as reuniões, tempo-espaços para uma descoberta de novas realidades possíveis.",
+    name: "Daniela Cidade",
+  },
+  {
+    quote:
+      "Acompanhei a segunda edição do Clube do Livro ELAborando Mulheridades e me chamou a atenção a escolha de autoras tão diferentes.",
+    body: "O que eu mais gostei foi perceber como um mesmo livro pode render leituras tão diversas. Às vezes, um trecho que passa despercebido para mim é justamente o que mais toca outra mulher.",
+    name: "Natália Maria Poock Delavequia",
+  },
+];
+---
+
+<Layout>
+  <div class="mb-28">
+    <!-- HERO SECTION  -->
+    <section class="relative overflow-hidden bg-secondary-100">
+      <div class="max-w-7xl mx-auto px-6 lg:px-10 pt-24 pb-28">
+        <div class="flex flex-col items-center text-center">
+          <p class="text-3xl lg:text-4xl tracking-tighter text-secondary-600 mb-2">
+            Clube do Livro · 3ª Edição
+          </p>
+
+          <h1 class="text-5xl sm:text-6xl lg:text-6xl tracking-tighter text-primary-600 mb-2">
+            ELAborando Mulheridades
+          </h1>
+
+          <p class="text-xl lg:text-2xl text-primary-700 max-w-2xl leading-snug tracking-tight mb-6">
+            Um convite ao encontro, à pausa e a ELAboração
+          </p>
+          <p class="text-xl text-primary-800 max-w-2xl leading-snug tracking-tight font-medium">
+            De março a junho de 2027
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="py-20 lg:py-28 bg-white">
+      <div class="px-4 max-w-3xl mx-auto text-center space-y-8">
+        <blockquote class="space-y-4">
+          <p class="text-xl lg:text-2xl font-light text-primary-800 leading-snug tracking-tight">
+            "Você acha que não fala a mesma língua, mas então se dá conta de que
+            a dor é a língua. Nós que temos passados conturbados nos
+            entendemos."
+          </p>
+          <cite class="block text-primary-400 text-sm font-medium uppercase tracking-widest not-italic">
+            Elif Shafak
+          </cite>
+        </blockquote>
+
+        <div class="w-12 h-px bg-primary-200 mx-auto"></div>
+
+        <p class="text-primary-700 text-lg leading-relaxed">
+          A nossa comunicação se encontra na dor que nasce da violência,
+          simplesmente, por sermos mulheres. Mas nasce também na audácia de
+          escutar a própria voz e na força de lutar coletivamente contra essa
+          violência para renascer.
+        </p>
+      </div>
+    </section>
+
+    <!-- SOBRE A EDIÇÃO -->
+    <section class="mx-auto py-20 lg:py-32 bg-primary-50">
+      <section class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="grid lg:grid-cols-12 gap-12">
+          <div class="lg:col-span-5">
+            <div class="sticky top-32">
+              <p class="text-sm uppercase tracking-[0.25em] font-semibold text-primary-500 mb-4">
+                Sobre a edição
+              </p>
+              <h2 class="text-3xl lg:text-4xl text-primary-600 leading-tighter tracking-tighter">
+                Um convite para elaborar uma nova temática: Cuidar dos outros
+                sem esquecer de si.
+              </h2>
+            </div>
+          </div>
+
+          <div class="lg:col-span-7 lg:col-start-6 space-y-6 text-lg leading-relaxed text-primary-800/90">
+            <p class="text-lg leading-relaxed text-primary-900">
+              Em duas edições, o Clube do Livro ELAborando Mulheridades reuniu
+              mulheres de diferentes regiões do Brasil, gerações e experiências
+              de vida. Juntas, realizamos uma travessia entre o Sul e o Norte
+              Global, percorrendo culturas, literaturas e linguagens, em um
+              processo vivo de ampliação da consciência, da empatia, do
+              conhecimento e das possibilidades de cuidado.
+            </p>
+            <p class="text-lg leading-relaxed text-primary-900">
+              Criamos um espaço de incentivo à leitura, de ampliação do olhar e
+              de trocas significativas. Compartilhamos inquietações, esperanças
+              e admiração. Reconhecemos nossas diferenças e nos certificamos de
+              que não estamos sozinhas.
+            </p>
+
+            <p class="text-lg leading-relaxed text-primary-900">
+              Com uma curadoria cuidadosa e uma condução especializada em
+              processos grupais, a terceira edição dessa travessia nos convida a
+              elaborar uma nova temática:{" "}
+              <strong>Cuidar dos outros sem esquecer de si.</strong>
+            </p>
+
+            <p class="text-lg leading-relaxed text-primary-900">
+              Quantas vezes uma mulher adia seus desejos para corresponder às
+              expectativas dos outros? E o que acontece quando amar, trabalhar e
+              cuidar parecem deixar pouco espaço para a própria existência?
+            </p>
+
+            <p class="text-lg leading-relaxed text-primary-900">
+              Sabemos que é possível cuidar dos outros sem renunciar ao cuidado
+              de nós mesmas. Temos também a convicção de que não basta dar tempo
+              ao tempo: é preciso ser intencional.
+            </p>
+
+            <p class="text-lg leading-relaxed text-primary-900">
+              É dessa necessidade que nasce a PAUSA de ELAborações. Precisamos
+              de tempo, linguagem e companhia para compreender as relações
+              humanas e, especialmente, para nos compreendermos nelas.
+            </p>
+
+            <p class="text-lg leading-relaxed text-primary-900">
+              Já aprendemos que a literatura nos oferece um espaço simbólico
+              para nos aproximarmos das contradições da experiência feminina: o
+              desejo de independência, as exigências do trabalho, as
+              ambivalências das relações afetivas, o adoecimento, a perda e a
+              necessidade de também receber cuidado. Nesta edição, convidamos
+              você a fazer uma pausa para reconhecer junto das personagens
+              desejos, escolhas e outras possibilidades de existência.
+            </p>
+          </div>
+        </div>
+      </section>
+    </section>
+
+    <!-- OBRAS -->
+    <section class="mx-auto py-20 lg:py-32">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 space-y-10 text-center">
+        <h2 class="text-3xl lg:text-4xl font-semibold text-primary-700 tracking-tighter">
+          Sobre as obras
+        </h2>
+        <div class="max-w-4xl mx-auto space-y-6 text-primary-900 leading-relaxed tracking-tight pb-8">
+          <p class="text-xl">
+            Quatro tradições literárias e culturais: Espanha, Nigéria, Argentina
+            e Estados Unidos. Juntas, essas obras nos permitem discutir a
+            experiência feminina sem pressupor uma mulher universal,
+            reconhecendo diferenças de classe, raça, identidade de gênero,
+            geração e contexto cultural.
+          </p>
+          <p class="text-xl">
+            Reconhecer-se. Escolher-se. Cuidar coletivamente. Reconstituir-se.
+          </p>
+          <p class="text-xl">Os livros, na ordem da travessia:</p>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-4 gap-8 mt-2">
+          {obras.map((obra) => (
+            <div class="text-center">
+              <div class="book-flip w-full overflow-hidden rounded-lg shadow-md mb-6 relative cursor-pointer">
+                <Image
+                  src={obra.src}
+                  alt={obra.alt}
+                  class="book-front w-full h-full object-cover transition-opacity duration-300"
+                />
+                <Image
+                  src={obra.srcHover}
+                  alt={obra.alt}
+                  class="book-back w-full h-full object-cover absolute inset-0 opacity-0 transition-opacity duration-300"
+                />
+              </div>
+              <p class="font-semibold text-lg text-primary-900 mb-1">
+                {obra.caption}
+              </p>
+              <p class="text-primary-900 mb-1">{obra.author}</p>
+              <p class="text-sm">{obra.month}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- UMA LENTE PARA A TRAVESSIA -->
+    <section class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 py-20 lg:py-32">
+      <!-- Layout duas colunas: capa + texto -->
+      <div class="flex flex-col sm:flex-row gap-12 items-start">
+        <Image
+          src={capaDororidade}
+          alt="Tudo sobre o amor: novas perspectivas, de Bell Hooks"
+          class="w-36 sm:w-64 rounded shadow-sm shrink-0 mx-auto sm:mx-0"
+        />
+        <div class="space-y-4">
+          <h2 class="text-3xl lg:text-4xl font-medium tracking-tighter text-primary-700 flex items-center mb-10 gap-2">
+            Outra lente para a travessia
+          </h2>
+          <div class="space-y-6 text-primary-900 leading-relaxed">
+            <p>
+              O que aprendemos a chamar de amor? E quanto do que fazemos em nome
+              dele nasce do desejo de cuidar, da obrigação ou do medo de
+              decepcionar? Na terceira edição do Clube, essas perguntas nos
+              acompanham enquanto lemos histórias de mulheres que buscam cuidar
+              dos outros sem esquecer de si.
+            </p>
+            <p>
+              Em Tudo sobre o amor: novas perspectivas, primeiro volume da
+              Trilogia do Amor, bell hooks nos convida a olhar para o amor como
+              uma prática que se aprende e se constrói no cotidiano. O livro
+              percorre os vínculos familiares, amorosos e de amizade e examina
+              como o racismo e o patriarcado atravessam o que aprendemos sobre
+              amar. Para a autora, o amor se realiza em gestos de cuidado,
+              respeito, honestidade e compromisso. É também uma questão de
+              justiça.
+            </p>
+            <p>
+              Essa ética amorosa é a lente da nossa travessia. Com ela, vamos
+              olhar para os vínculos que as personagens constroem, para as
+              formas de controle que se confundem com cuidado, para a
+              solidariedade que torna algumas vidas possíveis e para o que
+              acontece quando já não podemos proteger quem amamos. E, junto
+              delas, perguntar o que precisamos transformar nas nossas relações
+              para que possamos cuidar, receber cuidado e ter espaço para uma
+              vida própria.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- HISTÓRIAS QUE NOS ATRAVESSAM -->
+    <section class="mx-auto py-20 lg:py-32 bg-primary-50">
+      <div class="px-4 max-w-5xl px-4 sm:px-6 lg:px-8 space-y-6 mx-auto space-y-6">
+        <h2 class="text-3xl lg:text-4xl mb-10 font-medium tracking-tighter text-primary-700 flex items-center gap-2">
+          Histórias que nos atravessam e nos conectam
+        </h2>
+
+        <div class="space-y-6 text-primary-900 leading-relaxed">
+          <p>
+            A escolha dos livros foi discutida, negociada e deliberada
+            coletivamente. Cada obra desta edição nos coloca diante do cuidado
+            na experiência feminina, que se expressa de diferentes formas: no
+            cuidado de si, no cuidado com os outros e, sobretudo, na qualidade
+            dos vínculos que construímos.
+          </p>
+          <p>
+            O cuidado não é uma capacidade inata, essencialmente boa ou
+            propriamente feminina. É uma prática relacional marcada por
+            ambivalências, que se expressam no amor, na responsabilidade, mas
+            também no controle e na dominação. As relações de cuidado são
+            complexas e atravessam a autonomia, a carreira, a saúde e a
+            participação política das mulheres.
+          </p>
+          <p>
+            Começamos pelo cuidado de si, pela dificuldade de reconhecer e
+            assumir os próprios desejos. Passamos pelas tensões e escolhas entre
+            o cuidado com os outros, as relações de trabalho e a realização
+            pessoal.
+          </p>
+          <p>
+            Atravessamos, mais uma vez, a violência que emerge de dentro do
+            vínculo, nas contradições de um amor que machuca e nas relações que
+            aprisionam. Encontramos o cuidado onde talvez menos se espere: na
+            comunidade, nos vínculos de solidariedade que tornam possível a
+            existência.
+          </p>
+          <p>
+            Por fim, chegamos aos limites intransponíveis do cuidado, quando já
+            não podemos proteger aqueles que amamos e a vida que conhecemos se
+            transforma.
+          </p>
+          <p>
+            Enfrentar dilemas pessoais profundos também faz parte do cuidado. A
+            literatura pode ser nossa companheira diante da solidão e das
+            exigências emocionais de sustentar vínculos sem renunciar à própria
+            existência.
+          </p>
+          <p>
+            A literatura amplia horizontes, oferece recursos simbólicos e nos
+            ajuda a navegar no caos.a.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <section class="px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto space-y-6 pt-20 lg:pt-32">
+      <h2 class="text-xl font-medium lg:text-4xl font-medium tracking-tighter text-primary-700 flex items-center gap-2">
+        Para quem é este clube?
+      </h2>
+
+      <ul class="list-disc pl-4 space-y-2 text-primary-900">
+        <li>Para mulheres que cuidam, pensam e realizam.</li>
+        <li>
+          Para mulheres que desejam investir no próprio desenvolvimento
+          intelectual, emocional e cultural.
+        </li>
+        <li>
+          Para mulheres que querem cultivar uma existência que não se restrinja
+          às responsabilidades profissionais e familiares.
+        </li>
+        <li>
+          Para mulheres que valorizam boas interlocuções e desejam contar com
+          outras mulheres para pensar e criar.
+        </li>
+        <li>
+          Para mulheres que buscam elaborar suas experiências e construir novas
+          possibilidades de vida.
+        </li>
+        <li>
+          Para mulheres que desejam sair do modo automático e fazer escolhas
+          mais intencionais.
+        </li>
+        <li>
+          Para mulheres que reconhecem que cuidar dos outros não deve significar
+          esquecer de si.
+        </li>
+        <li>
+          Para mulheres que desejam romper com o isolamento intelectual e
+          compartilhar o prazer de ler, pensar e descobrir.
+        </li>
+      </ul>
+    </section>
+
+    <!-- AS MEDIADORAS -->
+    <section class="px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto space-y-10 py-20 lg:py-32">
+      <h2 class="text-3xl lg:text-4xl font-medium tracking-tighter text-center font-medium text-primary-700 gap-2 pb-10">
+        As mediadoras
+      </h2>
+
+      <div class="grid md:grid-cols-2 gap-32 items-start">
+        <div class="flex flex-col space-y-4">
+          <Image
+            src={mediadoraFlavia}
+            alt="Flavia Abade"
+            width="500"
+            height="600"
+            class="rounded-lg"
+          />
+          <h3 class="text-lg font-semibold">Flavia Abade</h3>
+          <p class="text-primary-900 leading-relaxed">
+            Educadora desde sempre, mãe de dois meninos, esposa apaixonante,
+            amiga leal, psicóloga com graduação e mestrado pela UFMG e doutorado
+            em Psicologia pela PUCMINAS. Atuei como gestora acadêmica no ensino
+            superior em diversos cursos, inclusive como diretora acadêmica de
+            medicina. Sou mineira, de BH. Gosto muito de ler, escrever, viajar,
+            sou apaixonada pela aprendizagem e tenho dois certificados de
+            atualização internacionais: em Educação pela Finland University e em
+            Ciência do Bem-estar pela Yale University.
+          </p>
+        </div>
+
+        <div class="flex flex-col space-y-4">
+          <Image
+            src={mediadoraRenata}
+            alt="Renata Andreoni"
+            width="500"
+            height="600"
+            class="rounded-lg"
+          />
+          <h3 class="text-lg font-semibold">Renata Andreoni</h3>
+          <p class="text-primary-900 leading-relaxed">
+            Mulher privilegiada, mas com muitas vulnerabilidades. Educadora,
+            comunicóloga, historiadora e doutora em Comunicação
+            (PUCRS/Sorbonne-Paris IV). Empreendedora social e ativista na luta
+            por equidade de gênero, raça e classe. Fundadora e presidente do
+            Instituto ELAborar. Desde 2010, atuo na liderança de equipes e
+            projetos de impacto em comunicação, educação, cultura e diversidade,
+            articulando Ensino, Pesquisa e Extensão. Na minha trajetória, uno
+            conhecimento acadêmico e propósito social, liderando iniciativas que
+            conectam diferentes saberes, diálogo e ação para fortalecer
+            comunidades e organizações mais plurais e sustentáveis.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- DEPOIMENTOS -->
+    <section class="mx-auto py-20 lg:py-32 bg-primary-50">
+      <div class="px-4 sm:px-6 lg:px-8 max-w-6xl mx-auto space-y-10">
+        <h2 class="text-xl lg:text-4xl font-medium tracking-tighter text-primary-700 text-center">
+          Vozes da 2ª edição
+        </h2>
+
+        <p class="text-center text-primary-900 max-w-3xl mx-auto">
+          Histórias, reflexões, conexões e pertencimento. Conheça a experiência
+          de mulheres que participaram da primeira edição do Clube do Livro
+          ELAborando Mulheridades.
+        </p>
+
+        <div class="grid md:grid-cols-2 gap-6">
+          {testimonials.map((t) => (
+            <div class="bg-white p-6 rounded-xl shadow-md flex flex-col">
+              <p class="text-primary-600 font-semibold leading-relaxed italic mb-4">
+                {t.quote}
+              </p>
+              <p class="text-primary-900 leading-relaxed flex-1">{t.body}</p>
+              <div class="pt-4 mt-auto">
+                <p class="font-semibold text-primary-700">{t.name}</p>
+              </div>
+            </div>
+          ))}
+        </div>
+      </div>
+    </section>
+
+    <!-- PAUSA & CUIDADO -->
+    <section class="px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto space-y-6 py-20 lg:py-32">
+      <h2 class="text-xl font-medium lg:text-4xl font-medium tracking-tighter text-primary-700 flex items-center gap-2 mb-10">
+        Leitura como caminho de cuidado e consciência
+      </h2>
+
+      <div class="space-y-6 text-primary-900 leading-relaxed">
+        <p>
+          Os livros que escolhemos para esta edição não são confortáveis, mas
+          são necessários! Eles nos convidam a olhar para o que preferiríamos
+          não ver, a nomear o que muitas vezes permanece sem nome, a reconhecer
+          em personagens ficcionais experiências que são dolorosamente reais.
+        </p>
+        <p>
+          Falar sobre violência a partir da literatura é uma escolha ética e
+          cuidadosa. A ficção cria distância suficiente para que possamos nos
+          aproximar do que dói. Ela nos oferece linguagem onde antes havia só
+          silêncio, e comunidade onde antes havia isolamento.
+        </p>
+        <p>
+          Cada encontro será um espaço de escuta, reflexão e partilha, sempre
+          sob as lentes da Comunicologia e da Psicologia, com a Cartografia
+          Literária como método de leitura relacional que observa como
+          estruturas culturais, afetos e autonomia se entrelaçam nas
+          experiências de mulheres de diferentes gerações, raças, classes,
+          sexualidades e trajetórias de vida.
+        </p>
+      </div>
+    </section>
+
+    <!-- TRAVESSIA -->
+    <section class="px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto space-y-6 pb-20 lg:pb-32">
+      <h2 class="text-xl font-medium lg:text-4xl font-medium tracking-tighter text-primary-700 flex items-center gap-2 mb-10">
+        Um clube que também é travessia
+      </h2>
+
+      <div class="bg-white p-6 lg:p-8 rounded-xl shadow-sm space-y-6 text-primary-900 leading-relaxed">
+        <p>
+          <span class="text-xl tracking-tight italic">
+            “As histórias conferem movimento à nossa vida interior e exterior.
+            Elas abrem portas.”
+          </span>
+          <br />- Clarissa Pinkola Estés
+        </p>
+
+        <p>
+          Na primeira edição, abrimos portas juntas. Percorremos o Brasil, a
+          Nigéria, a França e a Turquia, percorremos casamentos, maternidades,
+          trabalhos e silêncios. A literatura nos levou ao cinema, à música, à
+          poesia e a tantas outras expressões artísticas, ampliando o olhar e
+          tecendo conexões entre diferentes linguagens e culturas. Construímos
+          uma rede de mulheres que leram, conversaram e se reconheceram.
+        </p>
+
+        <p>
+          Na segunda edição, continuamos esta travessia. Agora com a coragem de
+          nomear o que nos fere, de entender as estruturas que sustentam a
+          violência, e de encontrar, na literatura e nas outras linguagens que
+          ela convoca (o cinema, a música, o nosso cotidiano...), e umas nas
+          outras, razões e forças para seguir.
+        </p>
+
+        <p>
+          Mais do que conteúdo sobre os livros, os encontros oferecem um espaço
+          de leitura que se transforma em prática de cuidado e reflexão, no qual
+          as mulheres se fortalecem por meio da cultura e da escuta.
+        </p>
+        <p>
+          O Clube ELAborando Mulheridades é um convite à PAUSA, à saúde e à
+          ELAboração. E também, cada vez mais, um ato de emancipação e
+          fortalecimento coletivo.
+        </p>
+      </div>
+    </section>
+
+    <!-- COMO FUNCIONA -->
+    <section class="mx-auto py-20 lg:py-32 bg-primary-50">
+      <div class="px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto space-y-6">
+        <h2 class="text-xl font-medium lg:text-4xl font-medium tracking-tighter text-primary-700 flex items-center gap-2">
+          Como funciona
+        </h2>
+
+        <div class="space-y-6 text-primary-900 leading-relaxed">
+          <p>
+            O Clube do Livro ELAborando Mulheridades acontecerá ao longo de 4
+            meses, de marco a junho de 2027, com 1 livro por mês.
+          </p>
+
+          <p>
+            Teremos 2 encontros ao vivo por mês, sempre às terças-feiras,
+            segunda e última do mês, das 19h às 20h30. Todas as conversas
+            ficarão gravadas e disponíveis de forma vitalícia.
+          </p>
+
+          <h3 class="font-semibold text-primary-700">
+            Estrutura dos encontros
+          </h3>
+          <ul class="list-disc pl-4 space-y-1 mb-6">
+            <li>Primeiro encontro – Leitura conjunta e partilha.</li>
+            <li>
+              Segundo encontro – Diálogo entre Psicologia e Comunicologia,
+              integrando literatura, cinema, música e outras expressões
+              artísticas, com a Cartografia Literária como método de leitura
+              relacional.
+            </li>
+          </ul>
+          <p>
+            O Clube é virtual, mas poderão ser marcados encontros presenciais
+            adicionais nas cidades de Belo Horizonte/MG e em Porto Alegre/RS.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- MATERIAIS -->
+    <section class="px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto space-y-6 py-20 lg:py-32">
+      <h2 class="text-xl font-medium lg:text-4xl font-medium tracking-tighter text-primary-700 flex items-center gap-2">
+        Conteúdos e materiais exclusivos
+      </h2>
+
+      <div class="space-y-4 text-primary-900 leading-relaxed">
+        <p>
+          Além dos encontros, cada obra contará com um material em PDF
+          exclusivo, produzido pelas mediadoras sob as lentes da Comunicologia e
+          da Psicologia.
+        </p>
+        <p>
+          O material de cada mês incluirá síntese e provocações sobre o livro,
+          curadoria de filmes, músicas, textos e outros conteúdos em diálogo com
+          a obra, e a Cartografia Literária com perguntas para a reflexão
+          individual e coletiva.
+        </p>
+      </div>
+    </section>
+
+    <!-- GRUPO TELEGRAM -->
+    <section class="px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto space-y-6 pb-20 lg:pb-32">
+      <h2 class="text-xl font-medium lg:text-4xl font-medium tracking-tighter text-primary-700 flex items-center gap-2">
+        Espaço de trocas
+      </h2>
+
+      <div class="space-y-6 text-primary-900 leading-relaxed">
+        <p>
+          As participantes também terão acesso a um grupo exclusivo no WhatsApp,
+          um espaço acolhedor para compartilhar impressões, experiências e
+          construir vínculos com outras mulheres entre os encontros.
+        </p>
+
+        <p>
+          O Clube do Livro ELAborando Mulheridades é uma experiência viva: feita
+          de leituras, escutas, partilhas e afetos. E, nesta edição, também de
+          coragem.
+        </p>
+      </div>
+    </section>
+
+    <!-- SEÇÃO INSTAGRAM -->
+    <section class="px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto pb-20 lg:pb-32">
+      <div class="relative bg-gradient-to-br from-primary-600 to-secondary-700 text-white rounded-2xl p-8 lg:p-12 shadow-xl overflow-hidden">
+        <!-- elemento decorativo sutil -->
+        <div class="absolute -top-10 -right-10 w-40 h-40 bg-white/5 rounded-full blur-2xl"></div>
+
+        <div class="relative flex flex-col md:flex-row items-center justify-between gap-8">
+          <div class="space-y-3 max-w-2xl text-center md:text-left">
+            <div class="flex items-center gap-3 justify-center md:justify-start">
+              <div class="bg-white/10 p-2 rounded-lg backdrop-blur-sm">
+                <!-- ícone real do Instagram -->
+                <svg
+                  xmlns="http://www.w3.org/2000/svg"
+                  width="24"
+                  height="24"
+                  viewBox="0 0 24 24"
+                  fill="currentColor"
+                  class="text-white"
+                >
+                  <path d="M12 2.16c3.2 0 3.58.01 4.85.07 3.25.15 4.77 1.69 4.92 4.92.06 1.27.07 1.65.07 4.85s-.01 3.58-.07 4.85c-.15 3.23-1.66 4.77-4.92 4.92-1.27.06-1.64.07-4.85.07s-3.58-.01-4.85-.07c-3.26-.15-4.77-1.7-4.92-4.92-.06-1.27-.07-1.65-.07-4.85s.01-3.58.07-4.85C2.38 3.9 3.9 2.31 7.15 2.23 8.42 2.17 8.8 2.16 12 2.16zM12 0C8.74 0 8.33.01 7.05.07c-4.35.2-6.78 2.62-6.98 6.98C.01 8.33 0 8.74 0 12s.01 3.67.07 4.95c.2 4.36 2.62 6.78 6.98 6.98C8.33 23.99 8.74 24 12 24s3.67-.01 4.95-.07c4.35-.2 6.78-2.62 6.98-6.98.06-1.28.07-1.69.07-4.95s-.01-3.67-.07-4.95c-.2-4.35-2.62-6.78-6.98-6.98C15.67.01 15.26 0 12 0zm0 5.84A6.16 6.16 0 1 0 18.16 12 6.16 6.16 0 0 0 12 5.84zM12 16a4 4 0 1 1 4-4 4 4 0 0 1-4 4zm6.41-10.85a1.44 1.44 0 1 1-1.44-1.44 1.44 1.44 0 0 1 1.44 1.44z"></path>
+                </svg>
+              </div>
+              <span class="text-sm font-semibold tracking-wider uppercase text-white/80">
+                Instagram do Clube do Livro
+              </span>
+            </div>
+
+            <h2 class="text-2xl lg:text-4xl font-bold tracking-tight leading-tight">
+              Acompanhe o Clube no Instagram
+            </h2>
+
+            <p class="text-white/90 text-lg leading-relaxed">
+              Discussões, conteúdos complementares e bastidores do&nbsp;
+              <strong>Clube do Livro ELAborando Mulheridades</strong> — tudo lá
+              no nosso perfil.
+            </p>
+          </div>
+
+          <div class="shrink-0 w-full md:w-auto">
+            <a
+              href="https://www.instagram.com/clubeelaborandomulheridades"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="group inline-flex items-center justify-center gap-2 bg-white text-primary-700 px-8 py-4 rounded-xl font-semibold shadow-lg hover:bg-secondary-50 hover:shadow-xl hover:-translate-y-0.5 active:translate-y-0 transition-all duration-200 w-full md:w-auto text-center"
+            >
+              Seguir @clubeelaborandomulheridades
+              <span class="sr-only">(abre em nova aba)</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="20"
+                height="20"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2.5"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="transition-transform duration-200 group-hover:translate-x-1"
+              >
+                <line x1="5" y1="12" x2="19" y2="12"></line>
+                <polyline points="12 5 19 12 12 19"></polyline>
+              </svg>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- INGRESSO AO CLUBE -->
+    <section class="mx-auto py-20 lg:py-32 bg-primary-50">
+      <section class="px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto space-y-10">
+        <h2 class="text-xl font-medium lg:text-4xl font-medium tracking-tighter text-primary-700 flex items-center gap-2">
+          Ingresso ao Clube
+        </h2>
+
+        <div class="space-y-6 text-primary-900 leading-relaxed">
+          <p>
+            Todo o lucro será destinado aos projetos sociais do Instituto
+            ELAborar. Participar do Clube é também um ato de solidariedade.
+          </p>
+
+          <h3 class="font-bold text-lg text-primary-700">Ingresso</h3>
+
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <!-- Cota Solidária (destaque) -->
+            <div class="border-2 border-primary-100 bg-white rounded-xl p-6 flex flex-col gap-4">
+              <div>
+                <span class="inline-block text-xs font-medium bg-primary-50 text-primary-700 px-3 py-1 rounded-md mb-3">
+                  Cota Inteira{" "}
+                </span>
+                <p class="text-3xl font-medium text-primary-700">R$ 400</p>
+              </div>
+              <p class="text-sm text-primary-800 leading-relaxed flex-1">
+                Contribuição que cobre integralmente os custos de produção e
+                realização do Clube, fortalecendo também os projetos de impacto
+                social do Instituto ELAborar.
+              </p>
+              <p class="text-xs text-primary-600 font-medium">
+                À vista ou em até 6x sem juros
+              </p>
+
+              <a
+                href="https://www.asaas.com/c/3dad524fyo4qqsd1"
+                target="_blank"
+                class="bg-primary-600 text-white px-6 py-2.5 rounded text-center text-sm font-medium hover:bg-primary-700 transition mt-auto"
+              >
+                Inscreva-se
+              </a>
+            </div>
+            <!-- Cota Intermediária -->
+            <div class="border border-primary-100 bg-white rounded-xl p-6 flex flex-col gap-4">
+              <div>
+                <span class="inline-block text-xs font-medium bg-primary-50 text-primary-700 px-3 py-1 rounded-md mb-3">
+                  Cota Intermediária
+                </span>
+                <p class="text-3xl font-medium text-primary-700">R$ 250</p>
+              </div>
+              <p class="text-sm text-primary-800 leading-relaxed flex-1">
+                Valor que contribui parcialmente para o custeio das atividades
+                do Clube, ajudando a viabilizar encontros, materiais e recursos
+                de comunicação.
+              </p>
+
+              <a
+                href="https://www.asaas.com/c/id2tox9dzb8i1cww"
+                target="_blank"
+                class="bg-primary-600 text-white px-6 py-2.5 rounded text-center text-sm font-medium hover:bg-primary-700 transition mt-auto"
+              >
+                Inscreva-se
+              </a>
+            </div>
+          </div>
+
+          <h3 class="text-xl font-medium lg:text-4xl font-medium tracking-tighter text-primary-700 flex items-center gap-2">
+            Um presente para as primeiras inscritas
+          </h3>
+
+          <p>
+            As 10 primeiras inscritas na 3ª edição do Clube ganharão um exemplar
+            de A contagem dos sonhos, de Chimamanda Ngozi Adichie, uma das obras
+            da nossa curadoria.
+          </p>
+
+          <p>
+            <strong>Observação:</strong> Os livros não estão inclusos e poderão
+            ser adquiridos na sua livraria de preferência. Estamos buscando
+            parcerias com editoras e lojas, esperamos em breve compartilhar boas
+            novidades por aqui!
+          </p>
+          <p>
+            Se você quer participar do Clube, mas não pode arcar com o valor da
+            inscrição, entre em contato com a gente para solicitar uma bolsa
+            integral.
+          </p>
+        </div>
+      </section>
+    </section>
+
+    <!-- POR QUE PARTICIPAR -->
+    <section class="px-4 sm:px-6 lg:px-8 max-w-5xl mx-auto space-y-6 pt-20 lg:pt-32">
+      <h2 class="text-xl font-medium lg:text-4xl font-medium tracking-tighter text-primary-700 flex items-center gap-2">
+        Por que participar?
+      </h2>
+
+      <ul class="list-disc pl-4 space-y-2 text-primary-900">
+        <li>Para ampliar o repertório literário, cultural e simbólico.</li>
+        <li>
+          Para desenvolver a capacidade de interpretar relações e contextos.
+        </li>
+        <li>
+          Para reconhecer padrões de relacionamento e compreender suas
+          ambivalências.
+        </li>
+        <li>
+          Para encontrar palavras para experiências e sentimentos difíceis de
+          nomear.
+        </li>
+        <li>
+          Para exercitar o pensamento crítico e compreender a complexidade das
+          relações humanas.
+        </li>
+        <li>
+          Para contar com a inteligência e a sensibilidade de outras mulheres na
+          elaboração de experiências.
+        </li>
+        <li>
+          Para ampliar perspectivas e construir novas possibilidades de escolha
+          e ação.
+        </li>
+        <li>
+          Para cultivar um tempo de qualidade dedicado à própria existência.
+        </li>
+      </ul>
+    </section>
+  </div>
+</Layout>
+
+<style>
+  @media (hover: hover) {
+    .book-flip:hover .book-front {
+      opacity: 0;
+    }
+    .book-flip:hover .book-back {
+      opacity: 1;
+    }
+  }
+
+  @media (hover: none) {
+    .book-flip.flipped .book-front {
+      opacity: 0;
+    }
+    .book-flip.flipped .book-back {
+      opacity: 1;
+    }
+  }
+</style>
+
+<script>
+  document.querySelectorAll(".book-flip").forEach((el) => {
+    el.addEventListener("click", () => {
+      el.classList.toggle("flipped");
+    });
+  });
+</script>

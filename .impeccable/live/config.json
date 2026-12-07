@@ -1,0 +1,10 @@
+{
+  "files": [
+    "src/layouts/Layout.astro",
+    "src/pages/causas-que-elaboram.astro",
+    "src/pages/programa-pilar.astro"
+  ],
+  "insertBefore": "</body>",
+  "commentSyntax": "html",
+  "cspChecked": true
+}
